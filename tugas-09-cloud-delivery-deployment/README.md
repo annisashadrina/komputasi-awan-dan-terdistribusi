@@ -44,7 +44,7 @@ Namun, Public Cloud murni kurang sesuai untuk Sistem Data Kependudukan karena in
 Oleh karena itu, kelompok kami memilih Private Cloud karena memberikan kendali lebih besar kepada pemerintah terhadap infrastruktur dan penyimpanan data kependudukan. Meskipun membutuhkan pengelolaan kapasitas dan pemeliharaan sendiri, Private Cloud dinilai lebih sesuai dengan kebutuhan kerahasiaan dan pengendalian data dalam sistem ini.
 
 ## Diagram rancangan
-
+![Rancangan Private Cloud Kependudukan](bukti/diagram.png)
 
 Diagram di atas menggambarkan rancangan Sistem Data Kependudukan menggunakan Private Cloud yang dikelola secara terpusat oleh pemerintah. Instansi pengguna, seperti Dukcapil daerah, kepolisian, bank untuk verifikasi KYC, dan instansi lainnya, mengakses layanan melalui jaringan aman. Akses tersebut dilengkapi kontrol akses dan autentikasi berbasis Role-Based Access Control (RBAC) agar setiap instansi hanya dapat menggunakan layanan sesuai kewenangannya.
 Portal instansi berfungsi sebagai layanan aplikasi (SaaS), sedangkan server, komputasi, storage, dan jaringan virtual disediakan melalui Infrastruktur Cloud (IaaS) yang dikelola pemerintah. Database inti menyimpan data kependudukan, seperti NIK, alamat, dan biometrik, di dalam infrastruktur yang berada dalam kendali pemerintah.
