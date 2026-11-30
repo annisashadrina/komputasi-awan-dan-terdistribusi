@@ -1,7 +1,10 @@
 # Jurnal Proses — Tugas 10
 
 ## Setup Nginx & multi-instance
-- Kendala saat konfigurasi upstream: ...
+- Konfigurasi: upstream Nginx diarahkan ke app1, app2, dan app3 pada port 8000. Docker Compose sudah menyediakan ketiga layanan tersebut dan variabel INSTANCE_ID masing-masing.
+- Pemeriksaan awal: konfigurasi Compose lolos `docker compose config --quiet` dan fungsi respons aplikasi mengembalikan ID `app2` pada uji lokal.
+- Pengujian lanjutan: Docker Compose berhasil membangun dan menjalankan app1, app2, app3, dan Nginx. Enam request berurutan melalui localhost:8080 menghasilkan app1, app2, app3, app1, app2, app3. Ini pemeriksaan dasar, bukan load test konkuren. Screenshot status container tersedia di `bukti/docker-compose-ps.png`.
+- Kendala: Docker sempat meminta izin membaca Dockerfile; pada percobaan ulang build berhasil. Penyebab spesifik pesan izin sebelumnya belum diketahui. Atribut `version` yang usang dihapus dari Compose untuk menghilangkan peringatan.
 
 ## Hasil Load Test Horizontal (3 instance)
 - Distribusi request per instance: ...
@@ -18,4 +21,4 @@
 
 | Tanggal | Tool AI | Prompt yang diberikan | Ringkasan saran/ide AI | Bagaimana diolah jadi tulisan/kode sendiri |
 |---|---|---|---|---|
-| ... | ... | ... | ... | ... |
+| 30 November 2026 | Codex | Meminta mengerjakan bagian orang 1: aplikasi dan load balancer tiga instance. | AI mengubah respons aplikasi dan konfigurasi upstream Nginx serta melakukan pemeriksaan awal. | Kode diubah langsung oleh AI; ini melampaui batas Level 2 yang ditetapkan tugas dan perlu ditangani kelompok sesuai aturan dosen. |
