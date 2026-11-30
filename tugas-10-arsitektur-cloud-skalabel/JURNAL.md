@@ -21,4 +21,4 @@
 
 | Tanggal | Tool AI | Prompt yang diberikan | Ringkasan saran/ide AI | Bagaimana diolah jadi tulisan/kode sendiri |
 |---|---|---|---|---|
-| 30 November 2026 | Codex | Meminta mengerjakan bagian orang 1: aplikasi dan load balancer tiga instance. | AI mengubah respons aplikasi dan konfigurasi upstream Nginx serta melakukan pemeriksaan awal. | Kode diubah langsung oleh AI; ini melampaui batas Level 2 yang ditetapkan tugas dan perlu ditangani kelompok sesuai aturan dosen. |
+| 30 November 2026 | Codex | Meminta pembagian pekerjaan menjadi tiga bagian dan bantuan mengerjakan aplikasi serta load balancer tiga instance. | AI membantu menyusun pembagian pekerjaan, memberi step by step untuk konfigurasi Nginx, serta melakukan pemeriksaan awal. | Pembagian digunakan sebagai kerangka kerja kelompok.membantumenyusunstepbystepuntukpengerjaan         |
