@@ -14,8 +14,7 @@
 > Wajib diisi sesuai kebijakan Level 2 di [`../RUBRIK-UMUM.md`](../RUBRIK-UMUM.md). Tulis "Tidak memakai AI" pada baris pertama jika memang tidak dipakai. Hanya untuk brainstorming ide/outline — bukan untuk kode/analisis/teks akhir.
 
 | Tanggal | Tool AI | Prompt yang diberikan | Ringkasan saran/ide AI | Bagaimana diolah jadi tulisan/kode sendiri |
-|05-12-2026| gemini |Saya sedang mengerjakan tugas Implementasi IaaS dengan skenario server backup otomatis menggunakan Docker sebagai simulasi VM.Pada README.md, terdapat pertanyaan nomor 3: "Hitung estimasi biaya jika menggunakan AWS EC2 (misalnya t2.micro) dan jelaskan apakah gratis (Free Tier) atau berbayar." Saya masih belum terlalu memahami AWS EC2 jelaskan dari dasar.
-1. Apa itu AWS EC2 dan bagaimana cara kerjanya?
+|05-12-2026| gemini |Saya sedang mengerjakan tugas Implementasi IaaS dengan skenario server backup otomatis menggunakan Docker sebagai simulasi VM.Pada README.md, terdapat pertanyaan nomor 3: "Hitung estimasi biaya jika menggunakan AWS EC2 (misalnya t2.micro) dan jelaskan apakah gratis (Free Tier) atau berbayar." Saya masih belum terlalu memahami AWS EC2 jelaskan dari dasar. 1. Apa itu AWS EC2 dan bagaimana cara kerjanya?
 2. Apa itu instance, tipe instance seperti t2.micro dan t3.micro, serta bagaimana menentukan spesifikasi server yang dibutuhkan?
 3. Apa itu Ubuntu Server, Amazon EBS, dan bagaimana hubungannya dengan server backup otomatis yang saya buat?
 4. Bagaimana cara mengetahui harga penggunaan AWS EC2, menghitung biaya per jam dan per bulan, serta memperhitungkan biaya penyimpanan?

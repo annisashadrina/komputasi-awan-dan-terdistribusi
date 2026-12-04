@@ -50,24 +50,31 @@ Berbeda dengan IaaS, PaaS menyediakan platform untuk menjalankan aplikasi tanpa 
 Simulasi Docker tidak cukup jika perusahaan membutuhkan pengaturan kernel Linux secara khusus, menggunakan sistem operasi dengan kernel yang berbeda dari host, atau membutuhkan lingkungan virtual yang lebih menyerupai server fisik secara penuh. Dalam kondisi tersebut, penggunaan VM asli lebih sesuai. Jadi, Docker cukup untuk simulasi menjalankan server dan menguji script otomatis pada tugas ini. Namun, Docker belum sepenuhnya menggambarkan cara kerja VM asli dalam layanan IaaS.
 3. Estimasi Kebutuhan dan Biaya Jika Di-deploy ke Cloud (AWS EC2)
 Jika server backup otomatis ini dipindahkan dari simulasi lokal ke layanan cloud seperti Amazon Web Services (AWS EC2), maka spesifikasi dan perkiraan biayanya dapat dijelaskan sebagai berikut:
+
 **Spesifikasi Instance yang Dibutuhkan:**
 - **Tipe Instance:** AWS EC2 `t3.micro` dengan spesifikasi 2 vCPU dan 1 GiB RAM. Spesifikasi ini cukup untuk menjalankan script Bash, Cron, dan proses backup sederhana.
 - **Operating System (AMI):** Ubuntu Server 22.04 LTS.
 - **Penyimpanan:** Amazon EBS tipe `gp3` sebesar 20 GB untuk menyimpan sistem operasi, data, hasil backup, dan file log.
+
 **Estimasi Biaya Penggunaan:**
 Dengan asumsi server menyala selama 730 jam dalam satu bulan, perkiraan biayanya adalah:
+
 A. **Komputasi (EC2):**
    - Harga sekitar $0,0104 per jam.
    - Perhitungan: $0,0104 × 730 jam = $7,59/bulan.
+
 B. **Penyimpanan (Amazon EBS):**
    - Harga sekitar $0,08 per GB per bulan.
    - Perhitungan: 20 GB × $0,08 = $1,60/bulan.
+
 C. **Transfer Data:**
    - Tidak ada biaya transfer internet jika proses backup hanya dilakukan dan disimpan di dalam server.
    - Biaya tambahan dapat muncul jika data dikirim ke luar server melalui internet atau ke wilayah AWS lain.
+
 **Total Estimasi Biaya:**
 $7,59 + $1,60 = $9,19 per bulan.
 Jika dikonversikan dengan asumsi kurs Rp16.700 per dolar, totalnya sekitar Rp153.000 per bulan. Biaya tersebut belum termasuk pajak dan biaya tambahan lainnya.
+
 **Ketentuan Free Tier:**
 AWS menyediakan program Free Tier bagi pengguna yang memenuhi persyaratan. Untuk akun baru sejak 15 Juli 2025, AWS memberikan kredit awal sebesar $100 dan kesempatan memperoleh tambahan kredit hingga $100. Masa penggunaan kredit berlaku hingga 6 bulan atau sampai kredit habis. Setelah kredit habis atau masa berlaku berakhir, penggunaan layanan akan dikenakan biaya sesuai pemakaian. Dengan demikian, AWS EC2 tidak selalu gratis. Jika kredit atau batas penggunaan gratis sudah habis, pengguna perlu membayar sesuai layanan yang digunakan.
 
