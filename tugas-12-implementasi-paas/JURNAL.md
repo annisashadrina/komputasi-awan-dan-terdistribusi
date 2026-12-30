@@ -1,10 +1,10 @@
 # Jurnal Proses — Tugas 12
 
 ## Platform PaaS dipilih
-- Nama platform & alasan: Kami memilih PythonAnywhere. Karena menyediakan layanan hosting Python dengan gratis dan Platform ini mendukung aplikasi berbasis Flask sehingga sesuai dengan kebutuhan deployment aplikasi FoodGo. Selain itu, pengguna tidak perlu mengelola server secara manual seperti pada layanan IaaS.
+- Kami memilih PythonAnywhere. Karena menyediakan layanan hosting Python dengan gratis dan Platform ini mendukung aplikasi berbasis Flask sehingga sesuai dengan kebutuhan deployment aplikasi FoodGo. Selain itu, pengguna tidak perlu mengelola server secara manual seperti pada layanan IaaS.
 
 ## Kendala saat deploy
-- Error build/start yang ditemui dan cara mengatasinya: Pada awalnya, deployment menggunakan Render mengalami kendala karena platform meminta penambahan metode pembayaran atau debit card, meskipun sudah memilih paket Free. Cara mengatasi nya kami menggunakan PythonAnywhere untuk deployment karena menyediakan paket gratis yang dapat digunakan untuk menjalankan aplikasi Flask.
+- Pada awalnya, deployment menggunakan Render mengalami kendala karena platform meminta penambahan metode pembayaran atau debit card, meskipun sudah memilih paket Free. Cara mengatasi nya kami menggunakan PythonAnywhere untuk deployment karena menyediakan paket gratis yang dapat digunakan untuk menjalankan aplikasi Flask.
 
 ## Link aplikasi aktif
 - https://wahyuriski.pythonanywhere.com/ (catatan: karena ini deployment secara free, link expired pada tanggal 30 january 2027, terimakasih hehe)
