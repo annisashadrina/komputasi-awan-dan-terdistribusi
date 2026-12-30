@@ -36,6 +36,34 @@ Jika kelompok kalian ingin coba platform lain (Railway, Fly.io, dll.) yang mungk
 2. Tabel perbandingan **tanggung jawab kalian vs tanggung jawab platform** (kaitkan ke *Shared Responsibility* yang akan dibahas lebih dalam di Tugas 14).
 3. Apa yang terjadi jika aplikasi kalian butuh **library sistem operasi khusus** yang tidak didukung platform PaaS (mis. driver khusus) — jelaskan kapan justru IaaS/kontainer custom (Tugas 11) lebih tepat dibanding PaaS.
 
+## Jawaban Kelompok
+1. Pada tugas ini, kelompok kami memilih PythonAnywhere sebagai platform untuk melakukan deployment aplikasi FoodGo. Aplikasi berbasis Flask yang telah dikembangkan berhasil dijalankan dan dapat diakses secara online melalui browser menggunakan URL publik. Halaman aplikasi menampilkan judul FoodGo PaaS, nama kelompok Josjis, waktu server, daftar anggota kelompok, serta tautan untuk mengakses endpoint /health.
+- Link aplikasi: https://wahyuriski.pythonanywhere.com/
+- Tampilan halaman utama aplikasi FoodGo
+![Tampilan halaman utama FoodGo](bukti/MainPage.png) 
+- Proses deployment PythonAnywhere
+![Proses deployment PythonAnywhere](bukti/deploy_pythonanywhere.png)
+![Konfigurasi deployment PythonAnywhere](bukti/deploy_pythonanywhere2.png)
+- Pengujian endpoint /health
+![Hasil pengujian endpoint health](bukti/health.png)
+
+2. Kelompok kami berfokus pada pengembangan aplikasi FoodGo, sedangkan pengelolaan infrastruktur ditangani oleh PythonAnywhere.
+Berikut tabel perbandingan tanggung jawab keduanya:
+
+   | **Aspek** | **Tanggung Jawab Pengembang** | **Tanggung Jawab Platform PaaS** |
+   |---|---|---|
+   | Kode aplikasi | Membuat, mengembangkan, dan memperbaiki kode aplikasi Flask. | Menyediakan lingkungan untuk menjalankan aplikasi. |
+   | Dependensi | Menentukan dan memasang library yang dibutuhkan melalui `requirements.txt`. | Menyediakan lingkungan untuk instalasi dan menjalankan dependensi. |
+   | Sistem operasi | Tidak perlu mengelola sistem operasi server secara langsung. | Mengelola sistem operasi dan pembaruan keamanan infrastruktur. |
+   | Web server | Tidak perlu memasang dan mengelola web server secara manual. | Menyediakan dan mengelola layanan web server. |
+   | Jaringan dan akses | Menyesuaikan aplikasi dengan konfigurasi platform. | Mengatur akses aplikasi melalui URL publik. |
+   | Keamanan | Menjaga keamanan kode, konfigurasi, dan data aplikasi. | Menjaga keamanan infrastruktur dan layanan yang dikelola. |
+   | HTTPS/TLS | Menggunakan domain yang disediakan platform. | Menyediakan dukungan HTTPS pada domain yang didukung. |
+   | Data | Mengelola data aplikasi dan kebutuhan pencadangannya. | Menyediakan fasilitas penyimpanan sesuai layanan yang tersedia. |
+   Berdasarkan tabel tersebut, penggunaan PaaS membuat kelompok kami tidak perlu mengelola infrastruktur server secara langsung. Jika dibandingkan dengan implementasi IaaS pada Tugas 11, pengelolaan server pada PaaS menjadi lebih sederhana karena sebagian besar kebutuhan infrastruktur telah ditangani oleh penyedia platform. Dengan demikian, kelompok kami dapat lebih berfokus pada pengembangan aplikasi. Pembagian tanggung jawab ini berkaitan dengan konsep Shared Responsibility, yaitu pembagian tanggung jawab antara pengguna dan penyedia layanan dalam pengelolaan serta keamanan sistem.
+
+3. PaaS memiliki keterbatasan dalam mengatur sistem operasi karena sebagian besar infrastruktur dikelola oleh penyedia platform. Oleh karena itu, apabila aplikasi membutuhkan library atau komponen sistem operasi khusus, seperti driver tertentu yang tidak didukung oleh PythonAnywhere, aplikasi mungkin tidak dapat berjalan dengan baik. Jika kebutuhan tersebut tidak dapat dipenuhi oleh PaaS, pengembang dapat menggunakan IaaS atau custom container. Melalui IaaS, pengembang memiliki akses lebih luas untuk mengatur sistem operasi dan memasang komponen tambahan. Selain itu, custom container seperti Docker pada Tugas 11 dapat digunakan untuk menentukan library dan konfigurasi lingkungan aplikasi melalui Dockerfile. Dengan demikian, PaaS lebih cocok untuk aplikasi yang dapat berjalan menggunakan fasilitas yang telah disediakan platform. Sementara itu, IaaS atau custom container lebih tepat digunakan apabila aplikasi membutuhkan pengaturan sistem operasi dan komponen khusus yang tidak didukung oleh PaaS.
+
 ## Struktur Submission
 
 ```
